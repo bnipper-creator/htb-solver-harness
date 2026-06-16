@@ -1,0 +1,31 @@
+# Engagement loot — never commit
+flags.txt
+tasks-answers.md
+*_chat_session.md
+
+# Scan output
+nmap_*.txt
+nmap_*.xml
+*.gnmap
+feroxbuster_*.txt
+gobuster_*.txt
+
+# Machine-specific exploits and scripts
+rce.py
+exploit_*.py
+
+# Blog posts staged from engagements (kept in ~/blog, not here)
+blog-post.md
+
+# Per-engagement findings (the template findings.md in repo root is the blank;
+# machine-dir copies with real data must stay local)
+*/findings.md
+loot/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.DS_Store
